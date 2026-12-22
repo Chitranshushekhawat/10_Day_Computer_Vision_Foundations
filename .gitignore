@@ -1,0 +1,26 @@
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+
+# Generated output folders
+cropped_images/
+sampled_frames/
+outputs/
+
+# Python cache and environment
+__pycache__/
+*.pyc
+venv/
+
+# VS Code settings
+.vscode/
