@@ -16,6 +16,15 @@
 cropped_images/
 sampled_frames/
 outputs/
+runs/
+day2_predictions.csv
+day2_test_predictions.csv
+day2_cifar10_raw/
+day2_cifar2/
+day2_runs/
+day2_domain_test/
+day2_domain_predictions.csv
+day2_baseline_predictions.csv
 
 # Python cache and environment
 __pycache__/
